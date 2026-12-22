@@ -26,7 +26,7 @@ In the early 1900s, humans had been investigating electromagnetism and matter on
 
 That this assumption breaks down itself seems an impossibility. And yet it *does* break down in various scenarios, and propagate more seeming impossibilities into the world that we can experimentally verify. Yes, time really does slow down from the perspective of moving observers. Yes, it is truly impossible to know both the position and velocity of a particle.
 
-It's my belief that to truly understand these impossibilities, one has to deeply understand what would happen in an idealistic, classical world, to see how that precise accounting of human intuition about Nature- classical mechanics- explains the familiar aspects of our existence. One has to see how, given the observations and intuitions we had access to back then, it was really the *only* theory we could have produced, and that the only reason we have realized that the "assumptions" of classical mechanics are even assumptions at all are because they have been pointed out to us by reality itself.
+It's my belief that to truly understand these impossibilities, one has to deeply understand what would happen in an idealistic, classical world, to see how that precise accounting of human intuition about Nature- classical mechanics- explains the familiar aspects of our existence. One has to see how, when we *only* have access to the most accessible and universal of observations, it really the *only* theory that can arise- that the only reason we have realized that the "assumptions" of classical mechanics are *assumptions* at all is because they have been pointed out to us by the reality classical mechanics itself made us aware of.
 
 # This repository
 
